@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+
+        <meta name="viewport"
+              content="width=device-width, initial-scale=1.0">
+
+        <meta name="description"
+              content="Portfolio Achmad Yazid Maulidin — Web Developer & web Developer.">
+
+        <meta name="theme-color"
+              content="#080b12">
+
+        <title>Yazid — Web Developer</title>
+
+        <!-- Google Fonts -->
+        <link rel="preconnect"
+              href="https://fonts.googleapis.com">
+
+        <link rel="preconnect"
+              href="https://fonts.gstatic.com"
+              crossorigin>
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+            rel="stylesheet">
+
+        <!-- Font Awesome -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+        <!-- CSS Portfolio -->
+        <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="brand" aria-label="Yazid home">
+      <span class="brand-mark">Y</span><span class="brand-name">yazid<span>.</span></span>
+    </a>
+    <div class="nav-menu" id="navMenu">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Ubah tema"><i class="fa-solid fa-moon"></i></button>
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Buka menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> Available for projects</div>
+          <p class="hello">Hi, I'm</p>
+          <h1>Achmad <span>Yazid</span><br>Maulidin.</h1>
+          <div class="role-line"><span id="typing">Web Developer</span><span class="caret">|</span></div>
+          <p class="hero-description">Saya membangun website yang clean, cepat, responsif, dan punya pengalaman pengguna yang terasa modern.</p>
+          <div class="hero-actions">
+            <a href="yazid.pdf" class="btn btn-primary" download><i class="fa-solid fa-download"></i> Download CV</a>
+            <a href="#projects" class="btn btn-ghost">Lihat project <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="quick-links">
+            <a href="https://github.com/yazidmaulidin-collab" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i> GitHub</a>
+            <a href="mailto:yazidmaulidin0508@gmail.com"><i class="fa-regular fa-envelope"></i> Email</a>
+            <a href="https://wa.me/6285717674513" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay">
+          <div class="code-orbit orbit-a"></div>
+          <div class="code-orbit orbit-b"></div>
+          <div class="profile-wrap">
+            <div class="profile-glow"></div>
+            <div class="profile-frame"><img src="yazid.png" alt="Foto profil Achmad Yazid Maulidin"></div>
+            <div class="floating-card fc-top"><span class="mini-icon"><i class="fa-solid fa-code"></i></span><div><b>6</b><small>Projects</small></div></div>
+            <div class="floating-card fc-bottom"><span class="mini-icon"><i class="fa-solid fa-layer-group"></i></span><div><b>web</b><small>Developer</small></div></div>
+          </div>
+        </div>
+      </div>
+      <div class="scroll-cue"><span></span> Scroll to explore</div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="section-heading reveal"><span class="section-kicker">01 / ABOUT</span><h2>Building with purpose,<br><span>not just pixels.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-panel reveal">
+          <div class="terminal-head"><span></span><span></span><span></span><b>about_yazid.js</b></div>
+          <pre><code><span class="code-purple">const</span> developer = {
+  name: <span class="code-green">"Achmad Yazid Maulidin"</span>,
+  role: <span class="code-green">"web Developer"</span>,
+  stack: [<span class="code-green">"Laravel"</span>, <span class="code-green">"PHP"</span>, <span class="code-green">"MySQL"</span>],
+  mindset: <span class="code-green">"clean + scalable"</span>
+};</code></pre>
+        </div>
+        <div class="about-copy reveal reveal-delay">
+          <p>Saya fokus pada pengembangan web dengan kombinasi <strong>clean code</strong>, UI yang rapi, dan struktur aplikasi yang mudah dikembangkan. Saya paling nyaman bekerja dengan Laravel, PHP, MySQL, HTML, CSS, dan JavaScript.</p>
+          <p>Portfolio ini dibuat untuk menampilkan cara saya berpikir sebagai developer: sederhana di permukaan, tetapi tetap solid di balik layar.</p>
+          <div class="stats-row">
+            <div><strong data-target="6">0</strong><span>Projects</span></div>
+            <div><strong data-target="0">0</strong><span>Clients</span></div>
+            <div><strong data-target="1">0</strong><span>Years learning</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-heading centered reveal"><span class="section-kicker">02 / STACK</span><h2>Tools I use to<br><span>ship things.</span></h2></div>
+      <div class="skills-grid">
+        <article class="skill-card reveal"><div class="skill-top"><i class="fa-brands fa-html5"></i><span>01</span></div><h3>HTML</h3><p>Semantic & accessible structure</p><div class="meter"><span style="--level:90%"></span></div></article>
+        <article class="skill-card reveal reveal-delay"><div class="skill-top"><i class="fa-brands fa-css3-alt"></i><span>02</span></div><h3>CSS</h3><p>Responsive & modern UI</p><div class="meter"><span style="--level:85%"></span></div></article>
+        <article class="skill-card reveal"><div class="skill-top"><i class="fa-brands fa-js"></i><span>03</span></div><h3>JavaScript</h3><p>Interactive frontend logic</p><div class="meter"><span style="--level:75%"></span></div></article>
+        <article class="skill-card reveal reveal-delay"><div class="skill-top"><i class="fa-brands fa-php"></i><span>04</span></div><h3>PHP</h3><p>Backend & server-side apps</p><div class="meter"><span style="--level:80%"></span></div></article>
+        <article class="skill-card reveal"><div class="skill-top"><i class="fa-solid fa-database"></i><span>05</span></div><h3>MySQL</h3><p>Relational database design</p><div class="meter"><span style="--level:70%"></span></div></article>
+        <article class="skill-card reveal reveal-delay"><div class="skill-top"><i class="fa-brands fa-laravel"></i><span>06</span></div><h3>Laravel</h3><p>Modern PHP web framework</p><div class="meter"><span style="--level:65%"></span></div></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal"><span class="section-kicker">03 / SELECTED WORK</span><h2>Projects that<br><span>made the cut.</span></h2></div>
+
+      <!-- Filter Bar Terbaru -->
+      <div class="filter-bar reveal">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="laravel">Laravel</button>
+        <button data-filter="php">PHP Native</button>
+        <button data-filter="node">Node.js</button>
+      </div>
+
+      <!-- Project Grid Terbaru -->
+            <div class="projects-grid" id="projectsGrid">
+
+              <!-- Project 1 -->
+              <article class="project-card reveal" data-tags="php" data-title="GudangKu Enterprise System" data-desc="Sistem manajemen inventaris berbasis web untuk mencatat data barang, supplier, dan transaksi secara real-time. Status: Masih tahap pengembangan." data-tech="PHP Native, HTML, CSS, JS">
+                <div class="project-visual" style="padding: 0;">
+                  <img src="GudangKu.png" alt="GudangKu" style="width: 100%; height: 100%; object-fit: cover; object-position: top left;">
+                  <span class="project-index" style="background: rgba(0,0,0,0.6); padding: 2px 8px; border-radius: 6px; top: 12px; right: 12px;">01</span>
+                </div>
+                <div class="project-info">
+                  <div>
+                    <span class="project-type">WEB APP (IN DEV)</span>
+                    <h3>GudangKu</h3>
+                    <p>Sistem inventaris & stok barang.</p>
+                  </div>
+                  <button class="project-open" type="button" aria-label="Lihat detail GudangKu"><i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+                  <div class="tech-list"><span>PHP Native</span><span>JS</span></div>
+                </div>
+              </article>
+
+              <!-- Project 2 -->
+              <article class="project-card reveal reveal-delay" data-tags="laravel" data-title="Portfolio Website" data-desc="Website portofolio personal dengan antarmuka modern untuk memamerkan karya dan CV. Status: Selesai." data-tech="Laravel 12">
+                <div class="project-visual" style="padding: 0;">
+                  <img src="Portfolio.png" alt="Portfolio Yazid" style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
+                  <span class="project-index" style="background: rgba(0,0,0,0.6); padding: 2px 8px; border-radius: 6px; top: 12px; right: 12px;">02</span>
+                </div>
+                <div class="project-info">
+                  <div>
+                    <span class="project-type">LANDING PAGE (SELESAI)</span>
+                    <h3>Portfolio Website</h3>
+                    <p>Portofolio personal interaktif.</p>
+                  </div>
+                  <button class="project-open" type="button" aria-label="Lihat detail Portfolio"><i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+                  <div class="tech-list"><span>Laravel 12</span></div>
+                </div>
+              </article>
+
+              <!-- Project 3 -->
+              <article class="project-card reveal" data-tags="laravel" data-title="Perpustakaan Digital" data-desc="Sistem manajemen perpustakaan untuk mengelola koleksi buku dan manajemen pengguna, dibangun menggunakan template ThemeWagon. Status: Masih tahap pengembangan." data-tech="Laravel 12, ThemeWagon">
+                <div class="project-visual" style="padding: 0;">
+                  <img src="Perpustakaan Digital.png" alt="Perpustakaan Digital" style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
+                  <span class="project-index" style="background: rgba(0,0,0,0.6); padding: 2px 8px; border-radius: 6px; top: 12px; right: 12px;">03</span>
+                </div>
+                <div class="project-info">
+                  <div>
+                    <span class="project-type">WEB APP (IN DEV)</span>
+                    <h3>Perpustakaan Digital</h3>
+                    <p>Manajemen buku & user.</p>
+                  </div>
+                  <button class="project-open" type="button" aria-label="Lihat detail Perpustakaan"><i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+                  <div class="tech-list"><span>Laravel 12</span></div>
+                </div>
+              </article>
+
+              <!-- Project 4 -->
+              <article class="project-card reveal reveal-delay" data-tags="laravel" data-title="Furni Interior Studio" data-desc="Website katalog e-commerce untuk studio desain interior modern. Menggunakan template ThemeWagon. Status: Masih tahap pengembangan." data-tech="Laravel 12, ThemeWagon">
+                <div class="project-visual" style="padding: 0;">
+                  <img src="Furni Studio.png" alt="Furni Studio" style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
+                  <span class="project-index" style="background: rgba(0,0,0,0.6); padding: 2px 8px; border-radius: 6px; top: 12px; right: 12px;">04</span>
+                </div>
+                <div class="project-info">
+                  <div>
+                    <span class="project-type">WEBSITE (IN DEV)</span>
+                    <h3>Furni Studio</h3>
+                    <p>Katalog interior modern.</p>
+                  </div>
+                  <button class="project-open" type="button" aria-label="Lihat detail Furni"><i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+                  <div class="tech-list"><span>Laravel 12</span></div>
+                </div>
+              </article>
+
+              <!-- Project 5 -->
+              <article class="project-card reveal" data-tags="laravel" data-title="Daftar Tugas (To-Do List)" data-desc="Aplikasi manajemen tugas fungsional untuk menambah, mengedit, dan melacak status pekerjaan harian. Status: Selesai." data-tech="Laravel">
+                <div class="project-visual" style="padding: 0;">
+                  <img src="Daftar Tugas.png" alt="To-Do List" style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
+                  <span class="project-index" style="background: rgba(0,0,0,0.6); padding: 2px 8px; border-radius: 6px; top: 12px; right: 12px;">05</span>
+                </div>
+                <div class="project-info">
+                  <div>
+                    <span class="project-type">WEB APP (SELESAI)</span>
+                    <h3>Daftar Tugas</h3>
+                    <p>Sistem manajemen produktivitas.</p>
+                  </div>
+                  <button class="project-open" type="button" aria-label="Lihat detail Tugas"><i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+                  <div class="tech-list"><span>Laravel</span></div>
+                </div>
+              </article>
+
+              <!-- Project 6 -->
+              <article class="project-card reveal reveal-delay" data-tags="node" data-title="AY Studio - Digital Solutions" data-desc="Landing page agensi untuk menawarkan jasa pembuatan website dan pengembangan sistem custom. Status: Masih tahap pengembangan." data-tech="HTML, CSS, Node.js">
+                <div class="project-visual" style="padding: 0;">
+                  <img src="AY Studio.png" alt="AY Studio" style="width: 100%; height: 100%; object-fit: cover; object-position: top;">
+                  <span class="project-index" style="background: rgba(0,0,0,0.6); padding: 2px 8px; border-radius: 6px; top: 12px; right: 12px;">06</span>
+                </div>
+                <div class="project-info">
+                  <div>
+                    <span class="project-type">LANDING PAGE (IN DEV)</span>
+                    <h3>AY Studio</h3>
+                    <p>Agensi solusi digital kreatif.</p>
+                  </div>
+                  <button class="project-open" type="button" aria-label="Lihat detail AY Studio"><i class="fa-solid fa-arrow-up-right-from-square"></i></button>
+                  <div class="tech-list"><span>Node.js</span><span>HTML/CSS</span></div>
+                </div>
+              </article>
+            </div>
+      <p class="empty-state" id="emptyState">Belum ada project di kategori ini.</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-card reveal">
+        <div class="contact-copy"><span class="section-kicker">04 / CONTACT</span><h2>Have an idea?<br><span>Let's build it.</span></h2><p>Kalau kamu punya project, website, atau sekadar mau ngobrol soal teknologi, langsung hubungi saya.</p><div class="contact-links"><a href="mailto:yazidmaulidin0508@gmail.com"><i class="fa-regular fa-envelope"></i><span>Email<small>yazidmaulidin0508@gmail.com</small></span></a><a href="https://wa.me/6285717674513" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp<small>Chat langsung</small></span></a><a href="https://github.com/yazidmaulindin-collab" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github"></i><span>GitHub<small>Source & projects</small></span></a></div></div>
+        <form id="contactForm" class="contact-form" novalidate><div class="form-title"><span>Send a message</span><i class="fa-solid fa-arrow-down"></i></div><label><span>Name</span><input type="text" id="formName" placeholder="Your name" autocomplete="name" required></label><label><span>Email</span><input type="email" id="formEmail" placeholder="you@example.com" autocomplete="email" required></label><label><span>Message</span><textarea id="formMessage" rows="5" placeholder="Tell me about your project..." required></textarea></label><div id="formFeedback" class="form-feedback" role="status" aria-live="polite"></div><button class="btn btn-primary full" type="submit"><span class="btn-text">Open WhatsApp</span><i class="fa-solid fa-arrow-up-right-from-square"></i></button></form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div><a href="#home" class="footer-brand">yazid<span>.</span></a><p>Designed & built with code.</p></div><div class="footer-social"><a href="https://github.com/yazidmaulindin-collab" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a><a href="https://www.instagram.com/ziiid_ddddd/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="mailto:yazidmaulidin0508@gmail.com" aria-label="Email"><i class="fa-regular fa-envelope"></i></a></div><span class="copyright">© <span id="year"></span> Yazid</span></footer>
+  <button id="backTop" type="button" aria-label="Kembali ke atas"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <div class="modal-overlay" id="projectModal" aria-hidden="true"><div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" type="button" aria-label="Tutup"><i class="fa-solid fa-xmark"></i></button><span class="section-kicker">PROJECT DETAIL</span><h2 id="modalTitle">Project</h2><div class="modal-tags" id="modalTags"></div><p id="modalDesc">Description</p><button class="btn btn-primary" id="modalLink" type="button">Tutup detail</button></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
